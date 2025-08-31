@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Reviews</title>
+</head>
+<body>
+    <h1>Test Reviews</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Review ID</th>
+                <th>User ID</th>
+                <th>Business ID</th>
+                <th>Stars</th>
+                <th>Useful</th>
+                <th>Funny</th>
+                <th>Cool</th>
+                <th>Text</th>
+                <th>Date</th>
+                <th>Business Name</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Iterate over the list of reviews -->
+            <tr th:each="review : ${listReviews}">
+                <td th:text="${review.rowNumber}">Review ID</td>
+                <td th:text="${review.userId}">User ID</td>
+                <td th:text="${review.businessId}">Business ID</td>
+                <td th:text="${review.stars}">Stars</td>
+                <td th:text="${review.useful}">Useful</td>
+                <td th:text="${review.funny}">Funny</td>
+                <td th:text="${review.cool}">Cool</td>
+                <td th:text="${review.text}">Text</td>
+                <td th:text="${review.date}">Date</td>
+                <td th:text="${review.businessName}">Business Name</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

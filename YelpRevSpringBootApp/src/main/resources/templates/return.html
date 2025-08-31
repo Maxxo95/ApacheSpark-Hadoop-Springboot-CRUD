@@ -1,0 +1,30 @@
+<!DOCTYPE HTML>
+<html xmlns:th="https://www.thymeleaf.org">
+<head>
+    <link rel="stylesheet" type="text/css" href="returnCss.css">
+    <title>Return</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+<body>
+    <h1>Reviews</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Row Number</th>
+                <th>Business ID</th>
+                <th>Text</th>
+                <th>Stars</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr th:each="review : ${reviews}">
+                <td th:text="${review.rowNumber}"></td>
+                <td th:text="${review.businessId}"></td>
+                <td th:text="${review.text}"></td>
+                <td th:text="${review.stars}"></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
+

@@ -1,0 +1,17 @@
+<!DOCTYPE HTML>
+<html xmlns:th="https://www.thymeleaf.org">
+<head> 
+    <link rel="stylesheet" type="text/css" href="reviewForm.css">
+    <title>Read</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+<body>
+    <h1>Select Review by Row Number</h1>
+    <form action="#" th:action="@{/read}" th:object="${read}" method="post">
+        <p>RowNumber: <input type="text" th:field="*{rowNumber}" /></p>
+       
+        <p><input type="submit" value="Submit" /> <input type="reset" value="Reset" /></p>
+    </form>
+</body>
+</html>
+

@@ -1,0 +1,28 @@
+<!DOCTYPE HTML>
+<html xmlns:th="https://www.thymeleaf.org">
+<head> 
+    <link rel="stylesheet" type="text/css" href="reviewForm.css">
+    <title>Update</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+<body>
+    <h2>Update Review</h2>
+    <form action="#" th:action="@{/update}" th:object="${update}" method="post">
+      <p>Select the row number of the Review you want to update: <input type="text" th:field="*{rowNumber}" /></p>
+        <p>Business ID: <input type="text" th:field="*{businessId}" /></p>
+        <p>Business Name: <input type="text" th:field="*{businessName}" /></p>
+        <p>Cool: <input type="text" th:field="*{cool}" /></p>
+        <p>Date: <input type="text" th:field="*{date}" /></p>
+        <p>Funny: <input type="text" th:field="*{funny}" /></p>
+        <p>Review ID: <input type="text" th:field="*{reviewId}" /></p>
+        <p>Stars: <input type="text" th:field="*{stars}" /></p>
+        <p>Text: <input type="text" th:field="*{text}" /></p>
+        <p>Useful: <input type="text" th:field="*{useful}" /></p>
+        <p>User ID: <input type="text" th:field="*{userId}" /></p>
+
+        <p><input type="submit" value="Submit" /> <input type="reset" value="Reset" /></p>
+    </form>
+</body>
+</html>
+
+

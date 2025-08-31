@@ -1,0 +1,22 @@
+<!DOCTYPE HTML>
+<html xmlns:th="https://www.thymeleaf.org">
+<head> 
+    <link rel="stylesheet" type="text/css" href="reviewForm.css">
+
+    <title>Reviews</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+
+
+<body>
+    <h2>Reviewws</h2>
+    <form action="#" th:action="@{/revieww}" th:object="${revieww}" method="post">
+        <p>How many rows you wish to print: <input type="text" th:field="*{rowNumber}" /></p>
+       
+        <p><input type="submit" value="Submit" /> <input type="reset" value="Reset" /></p>
+    </form>
+</body>
+</html>
+
+
+
